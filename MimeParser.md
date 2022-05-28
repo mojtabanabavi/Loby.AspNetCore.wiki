@@ -19,7 +19,9 @@ string ToExtension(string mimeType, string defaultExtension);
 
 ```
 
-The `ToExtension(string mimeType)`, only requires one string parameter. If it can't find a suitable file extension for mime, will return an empty string. see the below sample:
+The `ToExtension(string mimeType)`, only requires one string parameter. If it can't find a suitable file extension for mime, will return an empty string. 
+
+see the below sample:
 
 ```csharp
 
