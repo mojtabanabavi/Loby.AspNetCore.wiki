@@ -5,7 +5,7 @@ Provides a two-way mapping of file extensions to mime types and mime types to fi
 ## Namespace
 
 ```text
-Loby.AspNetCore.Tools
+Loby.AspNetCore.Helpers
 ```
 
 ## Map mime types to file extensions
