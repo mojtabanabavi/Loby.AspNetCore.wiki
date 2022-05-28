@@ -1,7 +1,23 @@
-## What is Loby.AspNetCore?
+# Loby.AspNetCore
 
-**[Loby](https://github.com/mojtabanabavi/Loby)** is a free, useful and open-source library that includes some useful extension methods and tools. This project is part of Loby that focuses on Asp.Net Core framework.
+**[Loby](https://github.com/mojtabanabavi/Loby)** is a free, useful and open-source library that includes some useful helpers and extension methods. This project is part of Loby that focuses on Asp.Net Core framework.
 
-## What's the Goal?
+[![NuGet version](https://img.shields.io/nuget/v/Loby.AspNetCore.svg?style=flat&label=nuget)](https://www.nuget.org/packages/Loby.AspNetCore/)
+[![Nuget Downloads](https://img.shields.io/nuget/dt/Loby.AspNetCore.svg?color=blue&label=Downloads)](https://www.nuget.org/packages/Loby.AspNetCore/)
+![GitHub](https://img.shields.io/github/license/mojtabanabavi/Loby.AspNetCore)
 
-I'm trying to develop a library that contains useful extension methods along with some services, helpers, etc. as tools, for using in my own projects. I think these tools are useful for others too, so i'm sharing them with you.
+## Benefits and features
+
+* Easy installation
+* Free and open-source
+* Contains useful helpers:
+    * MimeParser
+    * EnumParser
+* Contains useful services:
+    * ControllerDiscovery
+* Contains useful extension methods:
+    * HttpClient
+    * HttpRequest
+    * HttpResponse
+    * ModelStateDictionary
+    * Session
