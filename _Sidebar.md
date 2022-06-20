@@ -7,11 +7,12 @@
 * [EnumParser](https://github.com/mojtabanabavi/Loby.AspNetCore/wiki/EnumParser)
 
 **Services**
+* [RazorViewRender](https://github.com/mojtabanabavi/Loby.AspNetCore/wiki/RazorViewRenderService)
 * [ControllerDiscovery](https://github.com/mojtabanabavi/Loby.AspNetCore/wiki/ControllerDiscoveryService)
 
 **Extension Methods**
+* [Session](https://github.com/mojtabanabavi/Loby.AspNetCore/wiki/SessionExtensions)
 * [HttpClient](https://github.com/mojtabanabavi/Loby.AspNetCore/wiki/HttpClientExtensions)
 * [HttpRequest](https://github.com/mojtabanabavi/Loby.AspNetCore/wiki/HttpRequestExtensions)
 * [HttpResponse](https://github.com/mojtabanabavi/Loby.AspNetCore/wiki/HttpResponseExtensions)
 * [ModelStateDictionary](https://github.com/mojtabanabavi/Loby.AspNetCore/wiki/ModelStateDictionaryExtensions)
-* [Session](https://github.com/mojtabanabavi/Loby.AspNetCore/wiki/SessionExtensions)
