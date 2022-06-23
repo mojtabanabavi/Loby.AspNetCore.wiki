@@ -62,7 +62,7 @@ The [ControllerInfo](https://github.com/mojtabanabavi/Loby.AspNetCore/blob/maste
 | AreaName    | string                      | The name of area containing current controller. Area name could be provided by using `Microsoft.AspNetCore.Mvc.AreaAttribute`. |
 | IsSecured   | bool                        | A flag that specifies the current controller is protected or not. Protection could be provided by using `Microsoft.AspNetCore.Authorization.AuthorizeAttribute`. |
 | Attributes  | IList<System.Attribute>     | A list that contains all the custom attributes applied to the current controller. |
-| Actions     | IList<[ControllerActionInfo](https://github.com/mojtabanabavi/Loby.AspNetCore/blob/master/Loby.AspNetCore/Services/Models/ControllerActionInfo.cs)> | A list of all actions defined in the current controller. |
+| Actions     | IList<[ControllerActionInfo](https://github.com/mojtabanabavi/Loby.AspNetCore/wiki/ControllerDiscoveryService/#controlleractioninfo)> | A list of all actions defined in the current controller. |
 
 ### ControllerActionInfo
 
