@@ -79,7 +79,7 @@ Dictionary<int, string> ToDictionary<T>();
 
 ```
 
-This function returns a new instance of System.Collections.Generic.Dictionary that is created based on enum type T which the keys are the number assigned to each enum field and the values are System.ComponentModel.DescriptionAttribute.Description, if it's defined; otherwise the name of enum field.
+This function returns a new instance of `System.Collections.Generic.Dictionary` that is created based on enum type `T` which the keys are the number assigned to each field and the values are `System.ComponentModel.DescriptionAttribute.Description`, if it's defined; otherwise the name of enum field.
 
 A simple conversion would be like:
 
